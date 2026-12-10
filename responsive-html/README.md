@@ -7,3 +7,5 @@ Open index.html directly in a browser. The page demonstrates responsive CSS and 
 The screenshot shows the existing first-party Fieldnote design reference. The standalone page is a simplified implementation sample.
 
 ![Fieldnote demonstration](fieldnote-reference.png)
+
+![Rendered HTML demo](demo-screenshot.png)
